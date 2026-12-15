@@ -1,0 +1,28 @@
+services:
+  backend:
+    build: ./backend
+    image: abhinavyadavnetizen/docker-backend:latest
+    container_name: flask-backend
+    env_file:
+      - ./backend/.env
+    ports:
+      - "5000:5000"
+    networks:
+      - app-network
+
+  frontend:
+    build: ./frontend
+    image: abhinavyadavnetizen/docker-frontend:latest
+    container_name: express-frontend
+    environment:
+      - BACKEND_URL=http://backend:5000
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge
