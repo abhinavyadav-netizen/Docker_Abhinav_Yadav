@@ -1,7 +1,7 @@
 services:
   backend:
     build: ./backend
-    image: abhinavyadavnetizen/docker-backend:latest
+    image: abhinav9999/docker-backend:latest
     container_name: flask-backend
     env_file:
       - ./backend/.env
@@ -12,7 +12,7 @@ services:
 
   frontend:
     build: ./frontend
-    image: abhinavyadavnetizen/docker-frontend:latest
+    image: abhinav9999/docker-frontend:latest
     container_name: express-frontend
     environment:
       - BACKEND_URL=http://backend:5000

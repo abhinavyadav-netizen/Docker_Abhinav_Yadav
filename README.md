@@ -10,8 +10,8 @@ Both services run in the same Docker network (`app-network`). The frontend reach
 ## Links
 
 - GitHub: https://github.com/abhinavyadav-netizen/Docker_Abhinav_Yadav
-- Docker Hub (frontend): https://hub.docker.com/r/abhinavyadavnetizen/docker-frontend
-- Docker Hub (backend): https://hub.docker.com/r/abhinavyadavnetizen/docker-backend
+- Docker Hub (frontend): https://hub.docker.com/r/abhinav9999/docker-frontend
+- Docker Hub (backend): https://hub.docker.com/r/abhinav9999/docker-backend
 
 ## Folder structure
 
@@ -57,16 +57,16 @@ docker compose down
 ## Run using images from Docker Hub
 
 ```bash
-docker pull abhinavyadavnetizen/docker-backend:latest
-docker pull abhinavyadavnetizen/docker-frontend:latest
+docker pull abhinav9999/docker-backend:latest
+docker pull abhinav9999/docker-frontend:latest
 docker compose up -d
 ```
 
 ## Push images to Docker Hub
 
 ```bash
-docker login -u abhinavyadavnetizen
+docker login -u abhinav9999
 docker compose build
-docker push abhinavyadavnetizen/docker-backend:latest
-docker push abhinavyadavnetizen/docker-frontend:latest
+docker push abhinav9999/docker-backend:latest
+docker push abhinav9999/docker-frontend:latest
 ```
